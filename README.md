@@ -40,11 +40,11 @@ java -cp out university.Main
 
 ## Диаграмма классов 
 
-![Диаграмма классов](img/class diagram.png)
+![Диаграмма классов](img/class-diagram.png)
 
 ## Диаграмма use case 
 
-![Диаграмма use case](img/use case.png)
+![Диаграмма use case](img/use-case.png)
 
 ## Диаграмма activity
 
@@ -58,4 +58,4 @@ java -cp out university.Main
 
 Эта диаграмма получена из сгенерированного кода Java.
 
-![Диаграмма классов](img/class diagram reverse.png)
+![Диаграмма классов](img/class-diagram-reverse.png)
